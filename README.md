@@ -25,44 +25,66 @@
 
 ## About
 
-I'm an AI Engineer and Full Stack Developer at Symbiotes Martech, where I build LLM integrations, RAG pipelines and multi-agent workflows with LangGraph.
-I also handle full-stack development and client-facing delivery for SiteSync.live, a construction ERP and project management SaaS.
+I'm an AI Engineer and Full Stack Developer at Symbiotes Martech, where I build LLM integrations, RAG pipelines and multi-agent workflows with LangGraph, and handle full-stack development and client-facing delivery for SiteSync.live, a construction ERP and project management SaaS.
 Outside my day job, I take on freelance AI and automation projects under SimplifIQ.
 Next, I'm looking for a team where I can ship production LLM applications end to end.
 
+```python
+class Reddy:
+    role      = "AI Engineer · Full Stack Developer"
+    location  = "Bengaluru, India"
+    company   = "Symbiotes Martech Pvt Ltd"
+    building  = ["LLM apps", "RAG pipelines", "multi-agent workflows"]
+    stack     = ["Python", "FastAPI", "TypeScript", "React", "Next.js"]
+    open_to   = ["AI Engineer", "LLM Applications", "Full Stack"]
+```
+
 ---
 
-## Skills
+## Tech Stack
 
-### AI & LLM
-<img src="https://img.shields.io/badge/LangGraph-1E1B4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangChain-1E1B4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Gemini-1E1B4B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/OpenAI%20API-1E1B4B?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Claude%20API-1E1B4B?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/n8n-1E1B4B?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-
-<sub>RAG pipelines · multi-agent workflows · LLM integrations · workflow automation</sub>
-
-### Backend
+**AI & LLM**<br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,mysql&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,mysql&theme=light" alt="Python, FastAPI, Java, Spring, PostgreSQL, MySQL" height="44" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude,gemini,langchain,n8n&theme=dark" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude,gemini,langchain,n8n&theme=light" alt="ChatGPT, Claude, Gemini, LangChain, n8n" />
+</picture><br/>
+<sub>LangGraph · RAG pipelines · multi-agent workflows · OpenAI, Gemini and Claude APIs · workflow automation</sub>
+
+**Frontend**<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,nextjs,tailwindcss,vite&theme=dark" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,nextjs,tailwindcss,vite&theme=light" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" />
 </picture>
 
-<sub>REST APIs · SQLAlchemy · Pydantic · OAuth 2.0 / JWT</sub>
-
-### Frontend
+**Backend**<br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite&theme=light" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite" height="44" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=py,fastapi,java,spring,sqlalchemy,pydantic,jwt&theme=dark" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=py,fastapi,java,spring,sqlalchemy,pydantic,jwt&theme=light" alt="Python, FastAPI, Java, Spring, SQLAlchemy, Pydantic, JWT" />
 </picture>
 
-### Data
-<img src="https://img.shields.io/badge/Pandas-1E1B4B?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-1E1B4B?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/spaCy-1E1B4B?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy" /> <img src="https://img.shields.io/badge/Power%20BI-1E1B4B?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
-
-### Tools & Deployment
+**Data & Databases**<br/>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=light" alt="Docker, Git, GitHub, Vercel" height="44" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,pandas,numpy&theme=dark" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,pandas,numpy&theme=light" alt="PostgreSQL, MySQL, pandas, NumPy" />
 </picture>
 
-<sub>pytest · Render</sub>
+**DevOps & Tools**<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=docker,git,github,vercel,render,pytest&theme=dark" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,git,github,vercel,render,pytest&theme=light" alt="Docker, Git, GitHub, Vercel, Render, pytest" />
+</picture>
+
+---
+
+## Featured Projects
+
+**[zoho-chatbot](https://github.com/Reddy-Sud0/zoho-chatbot)**: AI-powered Zoho project chatbot with a LangGraph multi-agent backend on FastAPI, a Next.js frontend and OAuth 2.0.
+
+**[incident-agent](https://github.com/Reddy-Sud0/incident-agent)**: Multi-agent incident analysis in LangGraph. Triage, forensics, hypothesis and verifier agents turn logs and metrics into an incident report.
+
+**[spacez-review-intelligence](https://github.com/Reddy-Sud0/spacez-review-intelligence)**: AI review intelligence dashboard for premium villas, built with FastAPI, Gemini and React.
+
+**[lead-support-automation](https://github.com/Reddy-Sud0/lead-support-automation)**: n8n workflow that routes inbound leads to support by urgency, with spam, validation and duplicate checks.
 
 ---
 
