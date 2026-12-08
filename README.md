@@ -1,22 +1,24 @@
-<!-- Header -->
+<h1 align="center">Nitin Kumar Reddy</h1>
+
 <p align="center">
-  <img src="./assets/banner.svg" alt="Nitin Kumar Reddy, AI Engineer and Full Stack Developer" width="100%" />
+  <b>AI Engineer · Full Stack Developer</b><br/>
+  <sub>Bengaluru, India</sub>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=I+build+LLM+applications+and+RAG+pipelines;Multi-agent+workflows+with+LangGraph;Full-stack+products+with+FastAPI+and+Next.js" />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=I+build+LLM+applications+and+RAG+pipelines;Multi-agent+workflows+with+LangGraph;Full-stack+products+with+FastAPI+and+Next.js" alt="I build LLM applications, multi-agent workflows and full-stack products" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=I+build+LLM+applications+and+RAG+pipelines;Multi-agent+workflows+with+LangGraph;Full-stack+products+with+FastAPI+and+Next.js" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=1200&color=6366F1&center=true&vCenter=true&width=520&lines=I+build+LLM+applications+and+RAG+pipelines;Multi-agent+workflows+with+LangGraph;Full-stack+products+with+FastAPI+and+Next.js" alt="I build LLM applications, multi-agent workflows and full-stack products" />
   </picture>
 </p>
 
 <p align="center">
-  <strong>I build LLM applications, AI workflow automation and full-stack web products for businesses.</strong><br/>
-  Bengaluru, India · Open to AI engineering, LLM application and full-stack roles
+  I build LLM applications, AI workflow automation and full-stack web products for businesses.
 </p>
 
 <p align="center">
-  <a href="mailto:nitinreddy848@gmail.com"><img src="https://img.shields.io/badge/Email-nitinreddy848%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-AI%20%C2%B7%20LLM%20%C2%B7%20Full%20Stack-6366F1?style=flat-square&labelColor=0F172A" alt="Open to work: AI, LLM, Full Stack" />
+  <a href="mailto:nitinreddy848@gmail.com"><img src="https://img.shields.io/badge/Email-nitinreddy848%40gmail.com-6366F1?style=flat-square&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email" /></a>
 </p>
 
 ---
