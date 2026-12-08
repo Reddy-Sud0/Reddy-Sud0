@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,100:6366F1&text=Nitin%20Kumar%20Reddy&fontColor=FFFFFF&fontSize=44&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Full%20Stack%20Developer&descSize=18&descAlignY=58" alt="Nitin Kumar Reddy, AI Engineer and Full Stack Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Nitin Kumar Reddy, AI Engineer and Full Stack Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -32,28 +32,35 @@ Next, I'm looking for a team where I can ship production LLM applications end to
 
 ## Skills
 
-**AI / LLM** · LangGraph · RAG pipelines · multi-agent workflows · LLM integrations · workflow automation
+### AI & LLM
+<img src="https://img.shields.io/badge/LangGraph-1E1B4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/LangChain-1E1B4B?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Gemini-1E1B4B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/OpenAI%20API-1E1B4B?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Claude%20API-1E1B4B?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/n8n-1E1B4B?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
 
-**Backend**
+<sub>RAG pipelines · multi-agent workflows · LLM integrations · workflow automation</sub>
 
+### Backend
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,mysql&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,mysql&theme=light" alt="Python, FastAPI, Java, Spring, PostgreSQL, MySQL" height="40" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,mysql&theme=light" alt="Python, FastAPI, Java, Spring, PostgreSQL, MySQL" height="44" />
 </picture>
 
-**Frontend**
+<sub>REST APIs · SQLAlchemy · Pydantic · OAuth 2.0 / JWT</sub>
 
+### Frontend
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=light" alt="TypeScript, React, Next.js, Tailwind CSS" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite&theme=light" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Vite" height="44" />
 </picture>
 
-**Tools**
+### Data
+<img src="https://img.shields.io/badge/Pandas-1E1B4B?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-1E1B4B?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/spaCy-1E1B4B?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy" /> <img src="https://img.shields.io/badge/Power%20BI-1E1B4B?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
 
+### Tools & Deployment
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=docker,git&theme=light" alt="Docker, Git" height="40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=light" alt="Docker, Git, GitHub, Vercel" height="44" />
 </picture>
+
+<sub>pytest · Render</sub>
 
 ---
 
@@ -73,7 +80,3 @@ Built full-stack web applications with Java, Spring and MySQL.
 
 I'm **open to work** in AI engineering, LLM applications and full-stack development.<br/>
 Reach me at **[nitinreddy848@gmail.com](mailto:nitinreddy848@gmail.com)**.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,100:6366F1&section=footer" alt="" width="100%" />
-</p>
