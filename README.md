@@ -62,9 +62,6 @@ Next, I'm looking for a team where I can ship production LLM applications end to
 **AI Engineer / Full Stack Developer** · Symbiotes Martech Pvt Ltd · *Present*<br/>
 Build LLM integrations, RAG pipelines and LangGraph multi-agent workflows, and handle client-facing delivery for SiteSync.live.
 
-**Freelance AI & Automation Engineer** · SimplifIQ · *Ongoing*<br/>
-Design and deliver AI and workflow automation solutions for independent clients.
-
 **Java Full Stack Developer Intern** · JSpiders · *Aug 2023 – Feb 2024*<br/>
 Built full-stack web applications with Java, Spring and MySQL.
 
